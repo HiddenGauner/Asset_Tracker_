@@ -20,7 +20,7 @@ def load_portfolio(portfolio):
             parts[0] = float(parts[0])
             parts[2] = float(parts[2])
             portfolio.append(parts)
-        print(f"You have {len(portfolio)} assets")
+        print(f"You have {len(portfolio)} assets") # displays asset count
     except:
         print("No assets added yet.")
 
